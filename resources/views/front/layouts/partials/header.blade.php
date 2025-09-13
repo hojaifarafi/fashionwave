@@ -34,7 +34,7 @@
     <!-- Favicon -->
     <link rel="shortcut icon" href="{{asset('front/assets/images/favicon.png')}}" type="image/x-icon">
 
-    <link rel="stylesheet" href="{{asset('admin/css/toastr.min.css')}}">
+    <link rel="stylesheet" href="{{asset('front/assets/css/toastr.min.css')}}">
 
 </head>
 
@@ -150,7 +150,7 @@
                         <div class="header-right">
 
                             <div class="wishlist single-btn">
-                                <a href="wishlist.html" class="wishlist-btn header-btn">
+                                <a href="{{route('wishlist.index')}}" class="wishlist-btn header-btn">
                                     <div class="btn-left">
                                         <i class="btn-icon flaticon-like"></i>
                                         <span class="count wishListCuntFromController">0</span>
@@ -163,7 +163,7 @@
                                 </a>
                             </div>
                             <div class="compare single-btn">
-                                <a href="compare.html" class="compare-btn header-btn">
+                                <a href="{{route('compare.products')}}" class="compare-btn header-btn">
                                     <div class="btn-left">
                                         <i class="btn-icon flaticon-bar-chart"></i>
                                         <span class="count CompareCuntFromController">0</span>
@@ -198,15 +198,15 @@
                 <nav class="menu-area">
                     <ul class="main-menu">
                         <li class="menu-item menu-item-has-children active">
-                            <a class="menu-link" href="index.html">Home</a>
+                            <a class="menu-link" href="{{route('home')}}">Home</a>
                         </li>
-                        <li class="menu-item "><a class="menu-link" href="shop.html">Shop</a>
+                        <li class="menu-item "><a class="menu-link" href="{{route('shop')}}">Shop</a>
                         </li>
 
-                        <li class="menu-item "><a class="menu-link" href="about-us.html">About Us</a>
+                        <li class="menu-item "><a class="menu-link" href="{{route('about')}}">About Us</a>
                         </li>
                         <li class="menu-item ">
-                            <a class="menu-link" href="contact.html">Contact</a>
+                            <a class="menu-link" href="{{route('contact')}}">Contact</a>
                         </li>
 
                     </ul>

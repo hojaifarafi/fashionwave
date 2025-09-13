@@ -98,7 +98,7 @@
                 <div class="col-lg-4 col-md-6">
                     <a class="single-categorie" href="/product/category/5">
                         <div class="categorie-wrap">
-                            <div class="categorie-icon">
+                            <div class="categorie-icon" style="margin-left: 50px;">
                                 <i class="icon flaticon-blazer"></i>
                             </div>
                             <div class="categorie-info">
@@ -219,7 +219,7 @@
                     <div class="single-grid-product">
                         <div class="product-top">
                             <a href="/product/single/fit-flare-dress-2"><img class="product-thumbnal"
-                                    src="assets/images/products/tshirt.png" alt="product" /></a>
+                                    src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                             <div class="product-flags">
                                 <span class="product-flag sale">NEW</span>
                                 <span class="product-flag discount">-10.00</span>
@@ -262,7 +262,7 @@
                     <div class="single-grid-product">
                         <div class="product-top">
                             <a href="product-details.html"><img class="product-thumbnal"
-                                    src="assets/images/products/tshirt.png" alt="product" /></a>
+                                    src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                             <div class="product-flags">
                                 <span class="product-flag sale">HOT</span>
                                 <span class="product-flag discount">-10.00</span>
@@ -305,7 +305,7 @@
                     <div class="single-grid-product">
                         <div class="product-top">
                             <a href="/product/single/rosmo-namino-2"><img class="product-thumbnal"
-                                    src="assets/images/products/tshirt.png" alt="product" /></a>
+                                    src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                             <div class="product-flags">
                                 <span class="product-flag sale">HOT</span>
                                 <span class="product-flag discount">-10.00</span>
@@ -348,7 +348,7 @@
                     <div class="single-grid-product">
                         <div class="product-top">
                             <a href="/product/single/Best-t-Shirt-for-male"><img class="product-thumbnal"
-                                    src="assets/images/products/tshirt.png" alt="product" /></a>
+                                    src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                             <div class="product-flags">
                                 <span class="product-flag sale">NEW</span>
                                 <span class="product-flag discount">-10.00</span>
@@ -412,7 +412,7 @@
             </div>
             <div class="story-box-slide">
                 <div class="single-story-box">
-                    <img src="assets/images/avatar.jpg" class="avatar" alt="Testimonial">
+                    <img src="{{asset('front/assets/images/avatar.jpg')}}" class="avatar" alt="Testimonial">
                     <h3 class="story-title">Rony <span class="story-year">Engineer</span>
                     </h3>
                     <p class="story-content">I recently discovered FashionWave, and I must say it's become my go-to for
@@ -420,7 +420,7 @@
                         clothing that feels both high-quality and reasonably priced. </p>
                 </div>
                 <div class="single-story-box">
-                    <img src="assets/images/avatar2.jpg" class="avatar" alt="Testimonial">
+                    <img src="{{asset('front/assets/images/avatar2.jpg')}}" class="avatar" alt="Testimonial">
                     <h3 class="story-title">Dholi <span class="story-year">IT Officer</span>
                     </h3>
                     <p class="story-content">I recently discovered FashionWave, and I must say it's become my go-to for
@@ -428,7 +428,7 @@
                         clothing that feels both high-quality and reasonably priced. </p>
                 </div>
                 <div class="single-story-box">
-                    <img src="assets/images/avatar.jpg" class="avatar" alt="Testimonial">
+                    <img src="{{asset('front/assets/images/avatar.jpg')}}" class="avatar" alt="Testimonial">
                     <h3 class="story-title">Jakir <span class="story-year">CEO</span>
                     </h3>
                     <p class="story-content">I recently discovered FashionWave, and I must say it's become my go-to for
@@ -436,7 +436,7 @@
                         clothing that feels both high-quality and reasonably priced. </p>
                 </div>
                 <div class="single-story-box">
-                    <img src="assets/images/avatar2.jpg" class="avatar" alt="Testimonial">
+                    <img src="{{asset('front/assets/images/avatar2.jpg')}}" class="avatar" alt="Testimonial">
                     <h3 class="story-title">Nahar <span class="story-year">Programmer</span>
                     </h3>
                     <p class="story-content">I recently discovered FashionWave, and I must say it's become my go-to for
@@ -497,7 +497,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/fit-flare-dress-2"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -541,7 +541,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="product-details.html"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -585,7 +585,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/rosmo-namino-2"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -628,7 +628,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/Best-t-Shirt-for-male"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -676,7 +676,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/fit-flare-dress-2"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -720,7 +720,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="product-details.html"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -764,7 +764,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/rosmo-namino-2"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -807,7 +807,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/Best-t-Shirt-for-male"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -855,7 +855,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/fit-flare-dress-2}"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{asset('front/assets/images/products/tshirt.png')}}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -899,7 +899,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="product-details.html}"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -943,7 +943,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/rosmo-namino-2}"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -986,7 +986,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/Best-t-Shirt-for-male}"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -1034,7 +1034,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/fit-flare-dress-2"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -1078,7 +1078,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="product-details.html"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -1122,7 +1122,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/rosmo-namino-2"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">HOT</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -1165,7 +1165,7 @@
                             <div class="single-grid-product">
                                 <div class="product-top">
                                     <a href="/product/single/Best-t-Shirt-for-male"><img class="product-thumbnal"
-                                            src="assets/images/products/tshirt.png" alt="product" /></a>
+                                            src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="product" /></a>
                                     <div class="product-flags">
                                         <span class="product-flag sale">NEW</span>
                                         <span class="product-flag discount">-10.00</span>
@@ -1215,10 +1215,5 @@
     </div>
     <!-- Image Gallery area end here  -->
     <!-- Testimonial ara end here  -->
-    <div id="AddToCompareItemUrl" data-url="compare.html/add"></div>
-    <div id="AddToCartIntoSession" data-url="/cart/add"></div>
-    <div id="productWishlistUrl" data-url="wishlist.html/add"></div>
-    <div id="currency-price-url" data-url="/currency-price"></div>
-    <div id="currency-symbol-url" data-url="/currency-symbol"></div>
-    <div id="productImgAsset" data-url="/uploaded_files/product_image"></div>
+    
 @endsection

@@ -16,7 +16,7 @@
                     <div class="single-grid-product">
                         <div class="product-top">
                             <a href="javascript:void(0)"><img class="product-thumbnal"
-                                    src="assets/images/products/tshirt.png" alt="cart"></a>
+                                    src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="cart"></a>
                         </div>
                         <div class="product-info">
                             <div class="product-name-part">
@@ -44,13 +44,14 @@
                         </div>
                     </div>
                 </div>
+                
                 <!-- Product item end -->
                 <!-- Product item start -->
                 <div class="product-item cart-product-item">
                     <div class="single-grid-product">
                         <div class="product-top">
                             <a href="javascript:void(0)"><img class="product-thumbnal"
-                                    src="assets/images/products/tshirt.png" alt="cart"></a>
+                                    src="{{ asset('front/assets/images/products/tshirt.png') }}" alt="cart"></a>
                         </div>
                         <div class="product-info">
                             <div class="product-name-part">
@@ -87,11 +88,11 @@
                     <h3>Total</h3>
                     <h4 class="totalAmount"> $ 540</h4>
                 </div>
-                <a href="checkout.html" class="proceed-to-btn d-block text-center">
+                <a href="{{route('checkout.index')}}" class="proceed-to-btn d-block text-center">
                     Proceed To Checkout
                 </a>
                 <div class="view-cart-go">
-                    <a href="cart.html">View Cart</a>
+                    <a href="{{route('cart.index')}}">View Cart</a>
                 </div>
             </div>
         </div>
@@ -191,6 +192,13 @@
 
     <div id="DoNotSubscribe" data-url="/do_not_subscribe"></div>
     <div id="SubscribeStore" data-url="/subscribe/store"></div>
+
+    <div id="AddToCompareItemUrl" data-url="compare.html/add"></div>
+    <div id="AddToCartIntoSession" data-url="/cart/add"></div>
+    <div id="productWishlistUrl" data-url="wishlist.html/add"></div>
+    <div id="currency-price-url" data-url="/currency-price"></div>
+    <div id="currency-symbol-url" data-url="/currency-symbol"></div>
+    <div id="productImgAsset" data-url="/uploaded_files/product_image"></div>
 {{-- js part --}}
 <!-- Js file  -->
     <script src="{{asset('front/assets/js/jquery-3.6.0.min.js')}}"></script>
@@ -203,7 +211,7 @@
     <script src="{{asset('front/assets/js/front/sweat_aleart.js')}}"></script>
     <script src="{{asset('front/assets/js/common.js')}}"></script>
 
-    <script src="{{asset('admin/js/toastr.min.js')}}"></script>
+    <script src="{{asset('front/assets/js/toastr.min.js')}}"></script>
     <script>
         toastr.options = {
             "closeButton": false,
@@ -239,6 +247,8 @@
     </script>
     <script src="{{asset('front/assets/js/pages/home.js')}}"></script>
     <script src="{{asset('front/assets/js/pages/cart.js')}}"></script>
+    @stack('scripts')
+    {{-- js part end --}}
 
 </body>
 

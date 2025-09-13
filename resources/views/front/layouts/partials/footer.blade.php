@@ -1,3 +1,4 @@
+<toaster-container toaster-options="{'time-out': 3000, 'close-button':true, 'position-class':'toast-top-full-width'}"></toaster-container>
 <footer class="footer-area">
         <div class="footer-widget-area">
             <div class="container-fluid">
@@ -71,15 +72,15 @@
                                 <div class="single-widget">
                                     <h3 class="widget-title">Quick Links</h3>
                                     <ul class="widget-menu">
-                                        <li class="menu-item"><a class="menu-link" href="faq.html">Help
+                                        <li class="menu-item"><a class="menu-link" href="{{route('faq')}}">Help
                                                 &amp; FAQ</a></li>
-                                        <li class="menu-item"><a class="menu-link" href="terms.html">Terms of
+                                        <li class="menu-item"><a class="menu-link" href="{{route('terms')}}">Terms of
                                                 Conditions</a>
                                         </li>
-                                        <li class="menu-item"><a class="menu-link" href="privacy.html">Privacy
+                                        <li class="menu-item"><a class="menu-link" href="{{route('privacy')}}">Privacy
                                                 Policy</a>
                                         </li>
-                                        <li class="menu-item"><a class="menu-link" href="contact.html">Contact Us</a>
+                                        <li class="menu-item"><a class="menu-link" href="{{route('contact')}}">Contact Us</a>
                                         </li>
                                     </ul>
                                 </div>
@@ -93,12 +94,13 @@
                                 Receive our latest updates about our <br> products and promotions.
                             </p>
                             <div class="newsletter-form mb-40">
-                                <form id="subscribe_form" name="subscribe_form" method="POST">
+                                <form id="subscribe_form" action="{{ route('subscribe') }}" name="subscribe_form" method="POST">
+                                    @csrf
                                     <input type="hidden" name="_token" value="z8IzV1IjwBDBzh2xk5mWIRncryxtnW1G2NyKj67x">
                                     <div class="form-group">
                                         <input type="email" class="form-control subscribe" id="subscribe"
-                                            name="subscribe" placeholder="Email" required />
-                                        <button type="button" class="subscribe-btn subscribe_btn">Subscribe</button>
+                                            name="email" placeholder="Email" required />
+                                        <button type="button" id="subscribe_btn" class="subscribe-btn subscribe_btn">Subscribe</button>
                                     </div>
                                 </form>
                             </div>
@@ -115,3 +117,30 @@
             </div>
         </div>
 </footer>
+@push('scripts')
+    <script>
+        $(document).ready(function() {
+            $('#subscribe_btn').on('click', function() {
+                var email = $('#subscribe').val();
+                $.ajax({
+                    url: "{{ route('subscribe') }}",
+                    method: "POST",
+                    data: {
+                        email: email,
+                        _token: '{{ csrf_token() }}'
+                    },
+                    success: function(response) {
+                        toastr.success(response.message);
+                    },
+                    error: function(xhr) {
+                        var errors = xhr.responseJSON.errors;
+                        $.each(errors, function(key, value) {
+                            toastr.error(value[0]);
+                        });
+                    }
+                });
+                $('#subscribe').val('');
+            });
+        });
+    </script>
+@endpush
